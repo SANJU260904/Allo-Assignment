@@ -1,5 +1,7 @@
 # Allo Reservation System
 
+**🚀 Live Deployment:** [https://allo-reservation-sanju.vercel.app](https://allo-reservation-sanju.vercel.app)
+
 A full-stack, real-time inventory and reservation system with a futuristic cyber-glassmorphism design. Built with Next.js 15, React 19, Prisma, PostgreSQL (Supabase), and Upstash Redis.
 
 ## Features
